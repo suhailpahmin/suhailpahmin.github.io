@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bloom: Privacy Policy</title>
+<link rel="canonical" href="https://suhailpahmin.com/bloom/privacy/">
+<style>body{max-width:680px;margin:48px auto;padding:0 22px;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;line-height:1.6;color:#1a2421;background:#fff}
+h1{font-size:1.7em;margin:.4em 0 .2em}h2{font-size:1.15em;margin-top:1.8em}
+a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color:#4a5552}nav a{margin-right:14px}
+@media (prefers-color-scheme:dark){body{background:#111614;color:#e8eeec}a{color:#8fd3c7}.updated,nav{color:#b4bfbc}}</style>
+</head>
+<body>
+<nav><a href="/bloom/">← Bloom</a> <a href="/bloom/privacy/" aria-current="page">Privacy Policy</a> <a href="/bloom/terms/">Terms of Use</a> <a href="/bloom/support/">Support</a></nav>
+<h1>Bloom: Privacy Policy</h1>
+<p class="updated">Last updated: 3 December 2026 · Applies to Bloom 1.8</p>
+
+<p><strong>The short version.</strong> Bloom runs on your iPhone. Your transactions, balances, cards and receipts are not sent to the developer, and there is no Bloom server or Bloom account. If you are signed in to iCloud, Bloom syncs your data through your own private iCloud. If you set up a shared household, the household entries you choose to share go to the other person through iCloud. Anonymous crash reports and usage counts are sent to two third-party services only if you turn on "Share anonymous usage stats" in Settings. It is off until you do.</p>
+
+<h2>1. What data Bloom handles</h2>
+<p>Bloom is a personal-finance tracker. To do its job, it lets you record and organize:</p>
+<ul>
+  <li>Transactions you type, scan from receipts, speak via voice input, import from CSV or PDF statements, or have logged by a Shortcuts automation you set up.</li>
+  <li>Categories, accounts, credit cards, loans, installments, bills, budgets, savings goals and zakat details you set up.</li>
+  <li>Receipt images you capture, stored file-protected on your device, along with the text read from them.</li>
+  <li>Rate values you enter or accept for foreign-currency conversion.</li>
+</ul>
+<p>For credit cards, Bloom only stores what you type in: a nickname, network name, last four digits, your statement and due days, and limit. It never stores a full card number or CVV.</p>
+
+<h2>2. Where your data lives</h2>
+<ul>
+  <li><strong>On your iPhone.</strong> The primary store is a local database on your device. Receipt images are kept with iOS file protection.</li>
+  <li><strong>Your private iCloud.</strong> When you are signed in to iCloud, Bloom uses Apple CloudKit to sync your data between your own devices. Apple hosts this. The developer has no access to your iCloud contents. Bloom also keeps a small "has used Bloom" flag in iCloud so a reinstall can wait for your data to come back.</li>
+  <li><strong>A shared household (optional).</strong> See section 3.</li>
+</ul>
+
+<h2>3. Shared household</h2>
+<p>Bloom 1.8 lets two people share household expenses. You start it yourself and invite the other person through the iOS iCloud sharing sheet. Nothing is shared until the invite is accepted.</p>
+<ul>
+  <li><strong>What is shared.</strong> Only the household items: the household name and currency, each member's display name, the household budgets, the shared expenses (title, amount, category, date, who paid and how it is split), shared bills, and settle-ups. Your personal accounts, cards, receipts and other transactions are not part of it. If you choose to also share one of your own expenses, that expense becomes a household entry and is visible to the other person.</li>
+  <li><strong>Who can see it.</strong> You and the other household member. The household is stored in Apple CloudKit, in the owner's private iCloud space and shared with the other member through Apple's iCloud sharing. Both of you are using your own Apple IDs, and Apple's terms apply to that storage.</li>
+  <li><strong>Leaving or deleting.</strong> A member can leave, and the owner can delete the household, from the Household screen. If you leave, your past entries stay visible to the other person, marked as yours. You can export the household as a CSV before deleting it.</li>
+  <li><strong>Erase all data.</strong> The Erase all data button in Settings clears your personal data. It does not delete a household. Leave or delete the household first if you want that gone as well.</li>
+</ul>
+
+<h2>4. Crash reports and anonymous usage stats (off by default)</h2>
+<p>Bloom includes two small third-party SDKs. Neither starts unless you switch on <strong>Settings → Privacy → Share anonymous usage stats</strong>. The switch is off by default, and an older setting from before Bloom 1.6 is ignored, so nobody is opted in by an earlier choice. When the switch is off, Bloom makes no analytics or crash-report network calls.</p>
+<ul>
+  <li><strong>Sentry</strong> collects crash and app-hang reports: a stack trace, your iOS version, device model and app version, and a short trail of recent app events. Screenshots, view hierarchy and personal information are switched off, and performance tracing is off. If you tap <em>Send feedback</em> in Settings while this switch is on, the message you type and your optional email are sent through Sentry. If the switch is off, the feedback form opens your email app with a message to the address below instead.</li>
+  <li><strong>Aptabase</strong> collects anonymous usage counters, such as "onboarding completed" or "voice input used". Each event is a short name plus a small fixed set of simple fields, such as a duration in seconds, a count, an on/off value, the source of a first transaction, the reason a paywall was shown, or a subscription product ID. These events do not include amounts, merchants, notes or account details.</li>
+</ul>
+<p>Neither service is given your transactions, balances, merchant names, account details or receipt content. Events are tied to an anonymous install, not to your name or Apple ID. Both services run on servers that appear to be in the United States, so this data may be processed outside Malaysia. If you switch the setting off, Sentry is shut down straight away and Aptabase events stop being sent.</p>
+
+<h2>5. What Bloom does not collect</h2>
+<ul>
+  <li>No account, sign-up or email is required to use Bloom.</li>
+  <li>No advertising SDKs, tracking pixels or tracking. Bloom's privacy manifest declares no tracking.</li>
+  <li>No location, contacts, calendar, health data, or photo library access. The only photos are receipt images you capture with the camera.</li>
+  <li>No advertising identifier and no fingerprinting.</li>
+  <li>No financial data in crash reports or analytics.</li>
+</ul>
+
+<h2>6. Apple Pay and bank notification auto-log</h2>
+<p>Bloom does not connect to your bank. It offers two actions for iOS Shortcuts, and they only run if you build the automation yourself.</p>
+<ul>
+  <li><strong>Apple Pay purchases.</strong> A Shortcuts Wallet automation you create passes the card, amount and merchant of a purchase to Bloom, which adds it as a transaction.</li>
+  <li><strong>Bank notifications.</strong> A Shortcuts automation you create ("When I receive a notification from…") passes the notification's title and body to Bloom. Bloom reads the amount and merchant on your device and adds a transaction. If it cannot read the text, it saves an entry marked "Check this one", with the notification text as its note and no amount, so you can fill it in.</li>
+</ul>
+<p>Shortcuts runs on your device. The text is handled by Bloom on your device and is not sent to the developer or any Bloom server. You can remove either automation at any time in the Shortcuts app.</p>
+
+<h2>7. Apple Intelligence and on-device AI</h2>
+<p>On iPhones that support Apple Intelligence, Bloom uses Apple's on-device <strong>Foundation Models</strong> framework for a few features: category suggestions, natural-language transaction search, voice phrase parsing, receipt interpretation and the Insights advisor summary. These run on your device and Bloom does not send them to its developer. On devices without Apple Intelligence, Bloom uses rule-based logic for the same features.</p>
+
+<h2>8. Voice input</h2>
+<p>When you tap the mic to log a transaction, Bloom uses Apple's <strong>Speech framework</strong> for speech-to-text, with your permission for the microphone and speech recognition. Bloom does not force on-device recognition, so Apple may process the audio on its servers under Apple's privacy terms, depending on your device and settings. Bloom itself does not record or store the raw audio. The recognized text is kept only as the transaction you save.</p>
+
+<h2>9. Camera, receipts and statement imports</h2>
+<ul>
+  <li><strong>Camera.</strong> The camera is used only when you tap the scan icon to capture a receipt. The image, the text read by Apple's on-device Vision framework, and any fields interpreted from it are stored on your device with iOS file protection. They are not uploaded by Bloom. The receipt record can sync through your private iCloud like your other data.</li>
+  <li><strong>Statement imports.</strong> When you pick a CSV or PDF statement, Bloom reads it on your device to create transactions. Bloom does not upload the file. PDF passwords you type are used only to open that file.</li>
+</ul>
+
+<h2>10. Notifications</h2>
+<p>Bloom schedules local notifications on your device for card statement and due dates, bill reminders, the optional weekly digest and subscription trial reminders. Bloom has no server that sends you notifications. The app is set up to receive silent background updates from Apple's iCloud service, which is how iCloud sync and the household learn that something changed. These carry no message for you to read.</p>
+
+<h2>11. Subscriptions and payments</h2>
+<p>Bloom Pro is handled by Apple's <strong>StoreKit</strong>. Apple processes the payment and Bloom never sees your card details. Apple reports back to Bloom only what you have bought, so Pro features can unlock. Receipts, renewals and refunds live in your Apple ID. Manage or cancel subscriptions at iOS Settings → [your name] → Subscriptions. If you turn on analytics, Bloom may also count paywall events and the product ID involved (see section 4).</p>
+
+<h2>12. Face ID / Passcode</h2>
+<p>If you enable App Lock, Bloom asks iOS to authenticate you with Face ID, Touch ID or your device passcode. iOS handles the check. Bloom never sees your biometric or passcode data, only a yes or no result.</p>
+
+<h2>13. Widgets, Lock Screen and Live Activities</h2>
+<p>Home-screen and lock-screen widgets read a small snapshot that Bloom writes to a shared iOS App Group on your device. It holds figures such as what is safe to spend, upcoming bills and the plant shown on your Home screen. The snapshot stays on your iPhone. A "hide amounts" setting is available. Live Activities show the same locally computed numbers on your Lock Screen and Dynamic Island.</p>
+
+<h2>14. Sharing from Bloom</h2>
+<ul>
+  <li><strong>Weekly Replay image.</strong> You can share a picture of your week. Amounts are hidden unless you switch on "Show amounts", and that switch starts off each time. Bloom creates the image on your device and passes it to the iOS share sheet. What happens after that depends on the app you pick.</li>
+  <li><strong>Exports.</strong> CSV exports, the tax pack, monthly reports and household CSVs are files made on your device. When you share one, it goes where you send it.</li>
+  <li><strong>Links.</strong> A few screens, such as zakat, link to outside websites. If you open one, that site's own privacy policy applies.</li>
+</ul>
+
+<h2>15. Your controls</h2>
+<ul>
+  <li><strong>Turn analytics and crash reports on or off.</strong> Settings → Privacy → Share anonymous usage stats.</li>
+  <li><strong>Export your data.</strong> Settings → Data → Export all data. Bloom writes a CSV you can save or share.</li>
+  <li><strong>Delete your data.</strong> Settings → Data → Erase all data removes your transactions, receipts and settings from the app, and that change syncs to your other devices through iCloud. It does not remove a shared household (see section 3).</li>
+  <li><strong>iCloud.</strong> You can manage Bloom's iCloud data in iOS Settings → [your name] → iCloud.</li>
+  <li><strong>Uninstall.</strong> Deleting the app removes the local store. Any iCloud copy stays under your control in iCloud until you remove it.</li>
+  <li><strong>Data already sent.</strong> Crash reports and usage counts are anonymous, so we cannot look up which ones are yours. If you have a question, write to the address below.</li>
+</ul>
+
+<h2>16. Children's privacy</h2>
+<p>Bloom is not directed at children under 13 and does not knowingly collect any information from them.</p>
+
+<h2>17. Changes to this policy</h2>
+<p>If we materially change how Bloom handles data, we will update this page and the "Last updated" date above. Because Bloom does not have your contact information, we cannot notify you individually. Check back here or in the app's Settings if you are concerned.</p>
+
+<h2>18. Contact</h2>
+<p>Questions about privacy: <a href="mailto:suhailqamil@gmail.com">suhailqamil@gmail.com</a>.</p>
+</body>
+</html>
