@@ -13,13 +13,13 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
 <body>
 <nav><a href="/trevane/">← Trevane</a> <a href="/trevane/privacy/" aria-current="page">Privacy Policy</a> <a href="/trevane/terms/">Terms of Use</a> <a href="/trevane/support/">Support</a></nav>
 <h1>Trevane: Privacy Policy</h1>
-<p class="updated">Last updated: 3 December 2026 · Applies to Trevane 1.0</p>
+<p class="updated">Last updated: 9 December 2026 · Applies to Trevane 1.1</p>
 
 <p>Trevane is a medication reminder app with an optional caregiver feature. It is made by Suhail Pahmin in Kuala Lumpur, Malaysia. This page explains what information Trevane handles, where it goes, who can see it, and how you can delete it.</p>
 
 <h2>The short version</h2>
 <ul>
-  <li>Your reminders are scheduled on your iPhone.</li>
+  <li>Your reminders are scheduled on your iPhone. If iCloud is on, your medications and dose history are also backed up to your own iCloud.</li>
   <li>To make caregiver features work, Trevane also keeps a copy of your medication names, dose times and whether each dose was taken on our server. This happens even if you never sign in.</li>
   <li>We do not sell your information or use tracking SDKs.</li>
   <li>You can delete your account and everything we store for you from inside the app.</li>
@@ -32,7 +32,9 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
   <li><strong>Stock information:</strong> how many doses you have left of a medication and the level at which you want a low-stock warning.</li>
   <li><strong>Caregiver links:</strong> who is connected to you, the name you gave a caregiver when you created their invite, the invite code (valid for 48 hours), and the alert timing setting for that link.</li>
   <li><strong>Your display name and photo:</strong> only if you add them. A photo is stored privately and is only shown to people you are linked with.</li>
-  <li><strong>Notification address:</strong> a push notification token for your phone, so we can deliver caregiver nudges to it.</li>
+  <li><strong>Notification address:</strong> a push notification token for your phone, so we can deliver caregiver notifications to it.</li>
+  <li><strong>Last active time:</strong> when you last opened Trevane or recorded a dose, so a caregiver can be told if your phone has been quiet for a long time.</li>
+  <li><strong>Premium subscription:</strong> if you subscribe to Trevane Premium, which plan you have, whether it is active, when it ends, and Apple's transaction reference for it. Apple handles your payment. We never see your card details.</li>
   <li><strong>Feedback:</strong> if you use Send Feedback, the message you write and the app version.</li>
   <li><strong>Sign-in details:</strong> only if you choose to sign in (see below).</li>
 </ul>
@@ -55,20 +57,31 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
 </ul>
 <p>The caregiver's screen is built to show today's dose status and low-stock warnings, not your full medication list or history. To be clear about how this works behind the scenes: the dose, medication-name and stock information for a linked account is held in the same server tables that the caregiver's account is allowed to read. The app limits what the screen shows. Only link people you trust.</p>
 <p>A caregiver can send you a nudge. This is a push notification that tells you that person has a medication update for you and asks you to open the app. Their name is shown. Nudges are limited in number per day. The notification itself does not contain your medication names.</p>
+<p>A linked caregiver can also be notified when a dose has not been marked after its grace period, or when your phone has not opened Trevane for a long time. These notifications show your name and never contain a medication name.</p>
 <p>Trevane does not send text messages. Earlier test versions collected a caregiver phone number for a text message feature. That step has been removed from the app and phone numbers are no longer asked for.</p>
 
 <h2>Removing a caregiver</h2>
 <p>You can remove a linked caregiver, or cancel an invite that nobody has used yet, from the Caregiver section of the app. A caregiver can also leave a link themselves. Once a link is removed, that caregiver can no longer see your information. Unused invite codes expire after 48 hours and are deleted after a further 7 days.</p>
 
 <h2>Notifications</h2>
-<p>Your dose reminders are scheduled on your phone and do not need our server. If you allow notifications, Trevane uses Apple Push Notification service (APNs) to deliver caregiver nudges. For this we send a short message and your device token to Apple. We do not use any other push service.</p>
+<p>Your dose reminders, and the reminder before a free trial ends, are scheduled on your phone and do not need our server. If you allow notifications, Trevane uses Apple Push Notification service (APNs) to deliver caregiver nudges and caregiver notifications. For this we send a short message and your device token to Apple. We do not use any other push service.</p>
+
+<h2>iCloud backup, widgets and Apple Watch</h2>
+<p>If you are signed in to iCloud on your iPhone, Trevane saves your medications and dose history to your own iCloud (CloudKit), so a new phone with the same Apple ID can get them back. This copy is held by Apple in your iCloud account, and we cannot read it. You can see its status in Settings under Backup. If iCloud is off, your medications stay on your phone and on our server as described above.</p>
+<p>The Lock Screen widget and the Apple Watch app show your next dose using information on your own devices. In Settings you can turn off showing medication names on the Lock Screen widget.</p>
+
+<h2>Scanning a medication label</h2>
+<p>If you scan a medication label with the camera, the text is read on your iPhone. The photo is not uploaded and does not leave your device.</p>
+
+<h2>Sharing your medication list</h2>
+<p>The Share button on the Medications screen builds a plain-text list of your medications, doses and times and hands it to the iOS share sheet. It goes only where you choose to send it. We do not receive it.</p>
 
 <h2>Medication name search</h2>
 <p>When you type a medication name while adding a medication, Trevane sends the text you typed to the RxTerms service of the U.S. National Library of Medicine (clinicaltables.nlm.nih.gov), which returns matching drug names. The request goes straight from your phone to the National Library of Medicine, which is in the United States. It contains only the search text, not your account or any other detail, though your network address is visible to them as with any web request. See the National Library of Medicine's own policies for how they handle requests.</p>
 <p>Trevane uses publicly available data from the U.S. National Library of Medicine (NLM), National Institutes of Health, Department of Health and Human Services. NLM is not responsible for Trevane and does not endorse or recommend it or any other product.</p>
 
 <h2>Crash reports</h2>
-<p>Trevane uses Sentry to receive reports when the app crashes or hits a technical error, so we can fix it. Reports include technical details such as the app version, iOS version, device type and the error. We set Sentry up to remove user identity and web request details before sending, we do not turn on performance tracing, and we do not intentionally send medication names. Reports are for diagnosis only.</p>
+<p>Trevane uses Sentry to receive reports when the app crashes or hits a technical error, so we can fix it. Reports can also cover when the app stops responding. They include technical details such as the app version, iOS version, device type and the error. We set Sentry up to remove user identity and web request details before sending, we do not turn on performance tracing, and we do not intentionally send medication names. Reports are for diagnosis only.</p>
 
 <h2>No tracking</h2>
 <p>Trevane has no analytics or tracking SDKs. Trevane does not track you across other companies' apps or websites.</p>
@@ -76,7 +89,7 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
 <h2>Who else handles your data</h2>
 <ul>
   <li><strong>Supabase:</strong> hosts our database, sign-in and file storage.</li>
-  <li><strong>Apple:</strong> Sign in with Apple, and push notifications (APNs).</li>
+  <li><strong>Apple:</strong> Sign in with Apple, push notifications (APNs), iCloud backup if you use it, and the App Store for Premium purchases.</li>
   <li><strong>Google:</strong> Google Sign-In, if you choose it.</li>
   <li><strong>U.S. National Library of Medicine:</strong> medication name search, as described above.</li>
   <li><strong>Sentry:</strong> crash reports, as described above.</li>
@@ -84,7 +97,7 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
 <p>We do not sell your data or share it with anyone else, except where the law requires it.</p>
 
 <h2>How long we keep data</h2>
-<p>Dose, medication, stock, caregiver link and feedback information stays on our server until you delete your account or remove it. There is no automatic expiry. Unused caregiver invites are cleared as described above. Messages you send through Send Feedback are kept until your account is deleted.</p>
+<p>Dose, medication, stock, caregiver link and feedback information stays on our server until you delete your account or remove it. There is no automatic expiry. Unused caregiver invites are cleared as described above. Records of caregiver notifications are deleted after 30 days. Messages you send through Send Feedback are kept until your account is deleted.</p>
 
 <h2>Deleting your account and data</h2>
 <p>If you are signed in, go to Settings and choose Delete Account at the bottom. This permanently deletes your account and the information we hold for you, disconnects your caregivers, and clears the medications and history on your iPhone. If you signed in with Apple, we also cancel the Apple sign-in connection. This cannot be undone.</p>
@@ -109,6 +122,6 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
 <p>If we change this policy, we will update the date at the top. For significant changes we will tell you in the app.</p>
 
 <h2>Contact</h2>
-<p>Questions or requests about your data: <a href="mailto:suhailqamil@gmail.com">suhailqamil@gmail.com</a></p>
+<p>Questions or requests about your data: <a href="mailto:hello@suhailpahmin.com">hello@suhailpahmin.com</a></p>
 </body>
 </html>
