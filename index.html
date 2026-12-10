@@ -70,11 +70,14 @@ a{color:inherit}
 .altamis .see{color:#0F3D33}
 .ayah{width:fit-content;font-family:AmiriQuran,serif;font-size:clamp(24px,2.3vw,32px);line-height:2;margin:0 0 4px;color:rgba(255,255,255,.72);white-space:nowrap}
 
-/* temunota */
-.soon{position:relative;padding:clamp(96px,16vh,160px) var(--pad);text-align:center;overflow:hidden;background:linear-gradient(180deg,#0A0F12,#11181C)}
-.soon .word{margin:0;font-weight:800;letter-spacing:-.02em;line-height:.9;font-size:clamp(64px,14vw,220px);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.4)}
-.soon p{margin:24px 0 0;font-size:clamp(18px,1.6vw,22px);color:rgba(255,255,255,.78)}
-.soon .tag{display:inline-block;margin-top:18px;padding:7px 16px;border:1px solid rgba(255,255,255,.3);border-radius:99px;font-size:14px;color:rgba(255,255,255,.75)}
+/* otonotes (main app) */
+.otonotes{background:radial-gradient(60% 55% at 50% 95%,rgba(191,176,240,.22) 0%,transparent 70%),linear-gradient(160deg,#15122A 0%,#211D3A 60%,#2A2550 100%);border-top:1px solid rgba(255,255,255,.12)}
+.otonotes .inner{grid-template-columns:1fr;justify-items:center;text-align:center}
+.otonotes .txt{display:flex;flex-direction:column;align-items:center}
+.otonotes h2{max-width:16ch}
+.otonotes .sub{max-width:34ch}
+.otonotes .tag{display:inline-block;margin-top:22px;padding:7px 16px;border:1px solid rgba(255,255,255,.32);border-radius:99px;font-size:14px;color:rgba(255,255,255,.82)}
+.otonotes .see{color:#15122A}
 
 /* footer */
 .foot{padding:56px var(--pad) 40px;background:#11181C;border-top:1px solid rgba(255,255,255,.08)}
@@ -131,7 +134,7 @@ a{color:inherit}
 <body>
 <nav class="nav" id="nav" aria-label="Main">
  <b>Suhail Pahmin</b>
- <ul><li><a href="#trevane">Trevane</a></li><li><a href="#bloom">Bloom</a></li><li><a href="#altamis">Altamis</a></li><li><a href="#contact">Contact</a></li></ul>
+ <ul><li><a href="#otonotes">Otonotes</a></li><li><a href="#trevane">Trevane</a></li><li><a href="#bloom">Bloom</a></li><li><a href="#altamis">Altamis</a></li><li><a href="#contact">Contact</a></li></ul>
 </nav>
 
 <header class="hero">
@@ -143,6 +146,18 @@ a{color:inherit}
 </header>
 
 <main>
+ <a class="chap otonotes" id="otonotes" href="https://otonotes.app" aria-label="Visit otonotes.app">
+  <p class="word" aria-hidden="true" data-speed="0.92">Otonotes</p>
+  <div class="inner">
+   <div class="txt">
+    <img class="ic reveal" src="img/otonotes-logo-a3.svg" width="64" height="64" alt="">
+    <h2 class="reveal" style="--i:1">Read what people say, as they say it.</h2>
+    <span class="tag reveal" style="--i:2">Coming soon on iOS</span>
+    <span class="see reveal" style="--i:3">Visit otonotes.app <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+   </div>
+  </div>
+ </a>
+
  <a class="chap trevane" id="trevane" href="trevane/" aria-label="See Trevane">
   <p class="word" aria-hidden="true" data-speed="0.92">Trevane</p>
   <div class="inner">
@@ -183,11 +198,6 @@ a{color:inherit}
   </div>
  </a>
 
- <section class="soon" aria-labelledby="temu">
-  <h2 class="word reveal" id="temu">Temunota</h2>
-  <p class="reveal" style="--i:1">Meeting notes that stay simple.</p>
-  <span class="tag reveal" style="--i:2">Coming later</span>
- </section>
  <section class="about" aria-labelledby="about-h">
   <p class="label reveal">About</p>
   <h2 class="reveal" id="about-h" style="--i:1">Eight years building mobile apps.</h2>
