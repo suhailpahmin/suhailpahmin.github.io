@@ -13,7 +13,7 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
 <body>
 <nav><a href="/trevane/">← Trevane</a> <a href="/trevane/privacy/" aria-current="page">Privacy Policy</a> <a href="/trevane/terms/">Terms of Use</a> <a href="/trevane/support/">Support</a></nav>
 <h1>Trevane: Privacy Policy</h1>
-<p class="updated">Last updated: 9 December 2026 · Applies to Trevane 1.1</p>
+<p class="updated">Last updated: 11 December 2026 · Applies to Trevane 1.2</p>
 
 <p>Trevane is a medication reminder app with an optional caregiver feature. It is made by Suhail Pahmin in Kuala Lumpur, Malaysia. This page explains what information Trevane handles, where it goes, who can see it, and how you can delete it.</p>
 
@@ -36,6 +36,7 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
   <li><strong>Last active time:</strong> when you last opened Trevane or recorded a dose, so a caregiver can be told if your phone has been quiet for a long time.</li>
   <li><strong>Premium subscription:</strong> if you subscribe to Trevane Premium, which plan you have, whether it is active, when it ends, and Apple's transaction reference for it. Apple handles your payment. We never see your card details.</li>
   <li><strong>Feedback:</strong> if you use Send Feedback, the message you write and the app version.</li>
+  <li><strong>Nudge messages:</strong> if a caregiver with Premium writes their own message with a nudge, the text of that message (up to 140 characters). It is checked against a list of offensive words before it is saved.</li>
   <li><strong>Sign-in details:</strong> only if you choose to sign in (see below).</li>
 </ul>
 <p>The text of a medication name is not checked or interpreted by us. Please do not put information in medication or name fields that you would not want stored.</p>
@@ -53,11 +54,12 @@ a{color:#1d5a52}.updated{color:#4a5552;font-size:.92em}nav{font-size:.95em;color
 <ul>
   <li>your display name and photo, if you set them;</li>
   <li>the status of your doses, including medication names and times, and whether they were taken;</li>
-  <li>which medications are running low.</li>
+  <li>which medications are running low;</li>
+  <li>with Premium, a summary of the last week: how many doses were taken, skipped or not marked each day.</li>
 </ul>
 <p>The caregiver's screen is built to show today's dose status and low-stock warnings, not your full medication list or history. To be clear about how this works behind the scenes: the dose, medication-name and stock information for a linked account is held in the same server tables that the caregiver's account is allowed to read. The app limits what the screen shows. Only link people you trust.</p>
-<p>A caregiver can send you a nudge. This is a push notification that tells you that person has a medication update for you and asks you to open the app. Their name is shown. Nudges are limited in number per day. The notification itself does not contain your medication names.</p>
-<p>A linked caregiver can also be notified when a dose has not been marked after its grace period, or when your phone has not opened Trevane for a long time. These notifications show your name and never contain a medication name.</p>
+<p>A caregiver can send you a nudge. This is a push notification that tells you that person has a medication update for you and asks you to open the app. Their name is shown. Nudges are limited in number per day. The notification itself does not contain your medication names. A caregiver with Premium can add a short message of their own, which you see in the app, not in the notification. A nudge sent between 10 PM and 7 AM on your phone's clock is held until 7 AM, and dropped if you mark that dose first.</p>
+<p>A linked caregiver can also be notified when a dose has not been marked after its grace period, or when your phone has not opened Trevane for a long time. With Premium, a caregiver can also get a second alert an hour later if the dose is still not marked, and a summary on Sunday evening of how many doses were taken, skipped or not marked that week. These notifications show your name and never contain a medication name.</p>
 <p>Trevane does not send text messages. Earlier test versions collected a caregiver phone number for a text message feature. That step has been removed from the app and phone numbers are no longer asked for.</p>
 
 <h2>Removing a caregiver</h2>
